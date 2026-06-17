@@ -1,0 +1,10 @@
+SamAccountName;Name;GivenName;Surname;Password;OU
+pedro;Pedro;Pedro;Apelido;Temp2025!;OU=Admins,OU=PROJETO,DC=PDGL,DC=local
+dinis;Dinis;Dinis;Apelido;Temp2025!;OU=Admins,OU=PROJETO,DC=PDGL,DC=local
+guilherme;Guilherme;Guilherme;Apelido;Temp2025!;OU=Admins,OU=PROJETO,DC=PDGL,DC=local
+leonardo;Leonardo;Leonardo;Apelido;Temp2025!;OU=Admins,OU=PROJETO,DC=PDGL,DC=local
+UserA03;UserA03;UserA;03;Temp2025!;OU=Utilizadores,OU=PROJETO,DC=PDGL,DC=local
+UserB03;UserB03;UserB;03;Temp2025!;OU=Utilizadores,OU=PROJETO,DC=PDGL,DC=local
+UserC03;UserC03;UserC;03;Temp2025!;OU=Utilizadores,OU=PROJETO,DC=PDGL,DC=local
+UserD03;UserD03;UserD;03;Temp2025!;OU=Utilizadores,OU=PROJETO,DC=PDGL,DC=local
+UserE03;UserE03;UserE;03;Temp2025!;OU=Utilizadores,OU=PROJETO,DC=PDGL,DC=local
